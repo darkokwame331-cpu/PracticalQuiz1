@@ -1,0 +1,84 @@
+/* CSS Document */
+body {
+    background-color: #656868;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.background {
+    width: 640px;
+    margin: 30px auto;
+    border: 4px solid, #f4f4ee;
+}
+
+.whiteboader {
+    height: 140px;
+    padding-top: 30px;
+    padding-left: 20px;
+    background-image: url("../img/header.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.whiteboader h2 {
+    color: #fcf8e3;
+    letter-spacing: 10px;
+    margin-bottom: 0px;
+    font-size: 13px;
+}
+
+.whiteboader p {
+    color: #e2d179;
+    margin-top: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 9px;
+}
+
+.Main {
+    width: 640px;
+    background-image: url("../img/page_bg.jpg");
+    display: flex;
+}
+
+.Master {
+    padding-left: 10px;
+    width: 480px;
+}
+
+.Master h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #a0410d;
+}
+
+.Master p {
+    font-size: 14px;
+    padding-right: 10px;
+}
+
+.othercontent {
+    width: 160px;
+}
+
+.othercontent h4 {
+    background-color: #595438;
+    margin: 10px;
+    padding: 10px 10px;
+    color: #fcf8e3;
+}
+
+.othercontent p {
+    padding: 8px;
+
+}
+.othercontent ul li{
+    margin-bottom: 12px;
+    font-size: 11px;
+    list-style: square;
+}
+.Footer {
+ height: 70px; 
+ background-image: url("../img/footer.jpg");  
+ justify-content: center;
+ align-items: center;
+ display: flex;
+}
